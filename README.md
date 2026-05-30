@@ -220,16 +220,6 @@ tiktoken
 
 ---
 
-## 📸 Screenshots
-
-> _Add screenshots of the Chat UI here_
-
-| Chat Interface | Document Upload |
-|---|---|
-| ![Chat UI](screenshots/chat.png) | ![Upload](screenshots/upload.png) |
-
----
-
 ## 🗺️ Future Improvements
 
 - [ ] Support for DOCX, TXT, and web URL ingestion
