@@ -242,8 +242,8 @@ This project is licensed under the **MIT License** — see [LICENSE](LICENSE) fo
 ## 👤 Author
 
 **Chirag**
-- GitHub: [@your-username](https://github.com/your-username)
-- Email: your.email@example.com
+- GitHub: [@chiragkoshiya](https://github.com/chiragkoshiya)
+- Email: [koshiyachirag0000@gmail.com]
 
 ---
 
